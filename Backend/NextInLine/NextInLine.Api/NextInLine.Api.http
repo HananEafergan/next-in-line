@@ -1,0 +1,6 @@
+@NextInLine.Api_HostAddress = http://localhost:5084
+
+GET {{NextInLine.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
